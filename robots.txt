@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://simonvrolix-hub.github.io/hyrox-onderwijs/sitemap.xml
